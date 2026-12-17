@@ -21,6 +21,9 @@ Visita esporádica, primera vez, desde YouTube/GitHub; móvil con una mano o esc
 ## Accepted
 - glow-shadow en logos y CTA primario: viene del logo real (rayo con glow), decisión del propietario 2026-12-17
 - gradiente/scanlines del hero: eliminados en el tratamiento 2026-12-17 (fondo plano, el logo aporta el carácter)
+- Sitio multipágina (2026-12-17, decisión del propietario): Inicio, Mis Apps, Favorita, Sobre Mí y Contacto son páginas individuales; la home es un avance con teasers
+- Animaciones coreografiadas solo bajo `prefers-reduced-motion: no-preference`: secuencia de entrada en home con encendido del glow del logo como único momento bold, stagger de tarjetas al cargar, reveal al hacer scroll solo en features de detalle, View Transitions entre páginas si el navegador lo soporta. Sin JS, todo el contenido visible. Nada de parallax ni bucles infinitos.
+- Favorita enlaza a los repos de GitHub para dar Star: GitHub no permite auto-star por enlace; el copy lo dice («pulsa Star en el repo»)
 
 ## Off limits
 - Enlaces y nombres de archivo de las releases de GitHub (traductor-rust-v0.1.0-*.zip): son nombres reales de descarga, no copy

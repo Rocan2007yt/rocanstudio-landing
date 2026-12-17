@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mis Apps de ROCANSTUDIO: RustyTranslate y RustyCalculator. Herramientas offline para artistas y productores, con descarga y repo en GitHub.">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>Mis Apps - ROCANSTUDIO</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>document.documentElement.classList.add('js');</script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">ROCAN<span>STUDIO</span></a>
+            <button class="hamburger" id="hamburger" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            <nav class="nav-menu" id="nav-menu" aria-label="Principal">
+                <a href="index.html" class="nav-link">Inicio</a>
+                <a href="apps.html" class="nav-link" aria-current="page">Mis Apps</a>
+                <a href="favorite.html" class="nav-link">Favorita</a>
+                <a href="about.html" class="nav-link">Sobre Mí</a>
+                <a href="contact.html" class="nav-link">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="apps page-section" id="apps">
+            <div class="section-container">
+                <h1 class="section-title" data-anim style="--i:0">Mis Apps</h1>
+                <p class="section-subtitle" data-anim style="--i:1">Dos herramientas hechas en Rust: funcionan sin internet, sin cuentas y en español.</p>
+                <div class="apps-grid">
+                    <article class="app-card" data-anim style="--i:2">
+                        <img class="card-logo" src="assets/traductor-icon-256.png" srcset="assets/traductor-icon-256.png 256w, assets/traductor-icon.png 512w" sizes="88px" width="88" height="88" alt="Logo de RustyTranslate">
+                        <h2 class="card-title">RustyTranslate</h2>
+                        <p class="card-desc">Traductor nativo 100 % offline con OCR integrado. Traduce textos e imágenes sin internet, con atajos globales, historial y temas claro/oscuro.</p>
+                        <p class="app-meta">Versión v0.1.0 para Windows, Linux y macOS (64 bits).</p>
+                        <div class="card-actions">
+                            <a href="rustytranslate.html" class="card-button">Ver detalle y descargar</a>
+                            <a href="https://github.com/Rocan2007yt/traductor-rust" class="card-button card-button-ghost" target="_blank" rel="noopener">Ver en GitHub</a>
+                        </div>
+                    </article>
+                    <article class="app-card" data-anim style="--i:3">
+                        <img class="card-logo" src="assets/calculadora-icon-256.png" srcset="assets/calculadora-icon-256.png 256w, assets/calculadora-icon.png 512w" sizes="88px" width="88" height="88" alt="Logo de RustyCalculator">
+                        <h2 class="card-title">RustyCalculator</h2>
+                        <p class="card-desc">Calculadora gráfica en español para Windows, Linux, macOS y Android. Modo científico, precedencia correcta, historial y tema claro/oscuro.</p>
+                        <p class="app-meta">Versión v0.2 para Windows, Linux, macOS y Android.</p>
+                        <div class="card-actions">
+                            <a href="rustycalculator.html" class="card-button">Ver detalle y descargar</a>
+                            <a href="https://github.com/Rocan2007yt/RustyCalculator" class="card-button card-button-ghost" target="_blank" rel="noopener">Ver en GitHub</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="navbar-logo">ROCAN<span>STUDIO</span></span>
+                <p>&copy; 2026 ROCANSTUDIO. Todos los derechos reservados.</p>
+            </div>
+            <div class="footer-socials">
+                <a href="https://www.youtube.com/@DJ_Rocan" target="_blank" rel="noopener" class="social-link" aria-label="Canal de YouTube de ROCANSTUDIO">YouTube</a>
+                <a href="https://open.spotify.com/intl-es/artist/4fAxoLCW8jziVqmbhDoHHQ?si=4e20158ea86f4af9" target="_blank" rel="noopener" class="social-link" aria-label="Perfil de Spotify de ROCANSTUDIO">Spotify</a>
+                <a href="https://www.instagram.com/hackboy_07/" target="_blank" rel="noopener" class="social-link" aria-label="Perfil de Instagram de ROCANSTUDIO">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

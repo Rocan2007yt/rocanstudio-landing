@@ -8,9 +8,13 @@ Sitio web personal de **ROCANSTUDIO**: escaparate de mis apps creativas y herram
 
 | Página | Contenido |
 |---|---|
-| `index.html` | Portada: presentación, catálogo de apps, sección «¿Cuál es tu favorita?» (dos botones a cada app), «Sobre mí» y contacto (demo). |
-| `rustytranslate.html` | RustyTranslate: traductor nativo 100 % offline con OCR, atajos globales, historial y temas claro/oscuro. |
-| `rustycalculator.html` | RustyCalculator: calculadora gráfica en español (Windows, Linux, macOS y Android) con modo científico, historial y descargas por plataforma. |
+| `index.html` | Inicio: hero con logos animados, avance de apps, teaser de Favorita, Sobre Mí y Contacto. |
+| `apps.html` | Catálogo completo: RustyTranslate y RustyCalculator con descripción, versión/plataformas, enlaces a detalle y a GitHub. |
+| `favorite.html` | Dos tarjetas grandes: cada una abre el repo en GitHub (para dar Star) y enlace a detalle/descarga. |
+| `about.html` | Sobre ROCANSTUDIO: texto corto + CTAs a Mis Apps y Contacto. |
+| `contact.html` | Formulario demo etiquetado + canales directos (YouTube, Spotify, Instagram). |
+| `rustytranslate.html` | Detalle de RustyTranslate: features, versión, descargas por plataforma. |
+| `rustycalculator.html` | Detalle de RustyCalculator: features, versión, descargas por plataforma. |
 
 ## Apps
 
@@ -22,15 +26,21 @@ Las descargas de cada app se enlazan desde su página a las releases de su repos
 ## Estructura
 
 ```
-index.html            Portada y catálogo de apps
-rustytranslate.html   Página de RustyTranslate
-rustycalculator.html  Página de RustyCalculator
-styles.css            Estilos de todo el sitio
-script.js             Menú hamburguesa y formularios de la portada
-assets/               Iconos de las apps
+index.html            Inicio (hero + avances)
+apps.html             Catálogo completo
+favorite.html         Elige tu favorita (enlace a GitHub para Star)
+about.html            Sobre Mí
+contact.html          Contacto (demo) + canales
+rustytranslate.html   Detalle de RustyTranslate
+rustycalculator.html  Detalle de RustyCalculator
+styles.css            Estilos de todo el sitio (animaciones incluidas)
+script.js             Menú hamburguesa, formulario demo, scroll reveal
+assets/               Iconos de las apps (512/256 px + srcset)
 ```
 
-HTML, CSS y JavaScript puros (sin build), con las fuentes Orbitron y Rajdhani desde Google Fonts. El formulario de contacto es una demo etiquetada: no envía datos a ningún servidor.
+HTML, CSS y JavaScript puros (sin build), con las fuentes Orbitron y Rajdhani desde Google Fonts.
+El formulario de contacto es una demo etiquetada: no envía datos a ningún servidor.
+Animaciones coreografiadas: secuencia de entrada en home (encendido del glow naranja = rayo de marca), stagger de tarjetas al cargar, reveal al hacer scroll en features, View Transitions entre páginas donde el navegador lo soporte. `prefers-reduced-motion` respeta al usuario.
 
 ## Desarrollo y despliegue
 

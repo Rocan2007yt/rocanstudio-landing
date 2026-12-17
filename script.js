@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded', function () {
 
-    // ===== HAMBURGER MENU ===== (solo existe el botón en las 3 páginas)
+    // ===== HAMBURGER MENU =====
     const hamburger = document.getElementById('hamburger');
     const navMenu = document.getElementById('nav-menu');
 
@@ -32,8 +32,37 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
+    // ===== SCROLL REVEAL (IntersectionObserver) =====
+    // Solo se ejecuta si el navegador lo soporta y NO hay prefers-reduced-motion.
+    if ('IntersectionObserver' in window) {
+        var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!prefersReduced) {
+            var revealObserver = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+            document.querySelectorAll('[data-reveal]').forEach(function (el) {
+                revealObserver.observe(el);
+            });
+        } else {
+            // Reduced motion: mostrar todo inmediatamente
+            document.querySelectorAll('[data-reveal]').forEach(function (el) {
+                el.classList.add('is-visible');
+            });
+        }
+    } else {
+        // Fallback sin IntersectionObserver: mostrar todo
+        document.querySelectorAll('[data-reveal]').forEach(function (el) {
+            el.classList.add('is-visible');
+        });
+    }
+
     // ===== CONTACT FORM (demo: no envía datos a ningún servidor) =====
-    // Solo existe en index.html; en las páginas de detalle no debe romper el script.
     const contactForm = document.getElementById('contact-form');
     const contactSuccess = document.getElementById('contact-success');
 

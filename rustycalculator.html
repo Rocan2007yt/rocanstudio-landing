@@ -11,24 +11,25 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>document.documentElement.classList.add('js');</script>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
     <header class="navbar" id="navbar">
         <div class="navbar-container">
-            <a href="index.html#hero" class="navbar-logo">ROCAN<span>STUDIO</span></a>
+            <a href="index.html" class="navbar-logo">ROCAN<span>STUDIO</span></a>
             <button class="hamburger" id="hamburger" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-menu">
                 <span class="hamburger-line"></span>
                 <span class="hamburger-line"></span>
                 <span class="hamburger-line"></span>
             </button>
             <nav class="nav-menu" id="nav-menu" aria-label="Principal">
-                <a href="index.html#hero" class="nav-link">Inicio</a>
-                <a href="index.html#apps" class="nav-link">Mis Apps</a>
-                <a href="index.html#favorite" class="nav-link">Favorita</a>
-                <a href="index.html#about" class="nav-link">Sobre Mí</a>
-                <a href="index.html#contact" class="nav-link">Contacto</a>
+                <a href="index.html" class="nav-link">Inicio</a>
+                <a href="apps.html" class="nav-link" aria-current="page">Mis Apps</a>
+                <a href="favorite.html" class="nav-link">Favorita</a>
+                <a href="about.html" class="nav-link">Sobre Mí</a>
+                <a href="contact.html" class="nav-link">Contacto</a>
             </nav>
         </div>
     </header>
@@ -36,11 +37,11 @@
     <main>
         <section class="app-hero" id="top">
             <div class="app-hero-content">
-                <img class="app-hero-logo" src="assets/calculadora-icon.png" srcset="assets/calculadora-icon-256.png 256w, assets/calculadora-icon.png 512w" sizes="140px" width="140" height="140" alt="Logo de RustyCalculator">
-                <h1 class="app-hero-title">RustyCalculator</h1>
-                <p class="app-hero-subtitle">Calculadora gráfica en español para Windows, Linux, macOS y Android, escrita en Rust con eframe y egui. Sin internet, sin enviar datos a ningún sitio.</p>
-                <p class="app-meta">Versión v0.2 para Windows, Linux, macOS y Android. Hecha en Rust.</p>
-                <a href="#download" class="cta-button">Descargar</a>
+                <img class="app-hero-logo" data-anim style="--i:0" src="assets/calculadora-icon.png" srcset="assets/calculadora-icon-256.png 256w, assets/calculadora-icon.png 512w" sizes="140px" width="140" height="140" alt="Logo de RustyCalculator">
+                <h1 class="app-hero-title" data-anim style="--i:1">RustyCalculator</h1>
+                <p class="app-hero-subtitle" data-anim style="--i:2">Calculadora gráfica en español para Windows, Linux, macOS y Android, escrita en Rust con eframe y egui. Sin internet, sin enviar datos a ningún sitio.</p>
+                <p class="app-meta" data-anim style="--i:3">Versión v0.2 para Windows, Linux, macOS y Android. Hecha en Rust.</p>
+                <a href="#download" class="cta-button" data-anim style="--i:4">Descargar</a>
             </div>
         </section>
 
@@ -49,27 +50,27 @@
                 <h2 class="section-title">Qué puede hacer RustyCalculator</h2>
                 <p class="section-subtitle">Básica y científica, con precedencia correcta y formato en español.</p>
                 <div class="features-grid">
-                    <div class="feature-item">
+                    <div class="feature-item" data-reveal>
                         <h3 class="feature-title">Básica y científica</h3>
                         <p class="feature-text">Suma, resta, multiplicación, división y porcentaje, más modo científico: paréntesis, potencias, raíz cuadrada, inverso, valor absoluto, π, e y Ans.</p>
                     </div>
-                    <div class="feature-item">
+                    <div class="feature-item" data-reveal>
                         <h3 class="feature-title">Precedencia correcta</h3>
                         <p class="feature-text">2 + 3 × 4 = 14, (2 + 3) × 4 = 20 y la potencia asocia por la derecha: 2^3^2 = 512. Tras el resultado puedes seguir calculando o empezar de cero.</p>
                     </div>
-                    <div class="feature-item">
+                    <div class="feature-item" data-reveal>
                         <h3 class="feature-title">Formato en español</h3>
                         <p class="feature-text">Coma decimal, enteros sin decimales innecesarios y notación científica solo para valores extremos. Errores en español, sin que la app se cierre.</p>
                     </div>
-                    <div class="feature-item">
+                    <div class="feature-item" data-reveal>
                         <h3 class="feature-title">Historial y copiar</h3>
                         <p class="feature-text">Guarda cada cálculo completado en el historial, carga un resultado al tocar su entrada y copia el valor actual al portapapeles con un botón.</p>
                     </div>
-                    <div class="feature-item">
+                    <div class="feature-item" data-reveal>
                         <h3 class="feature-title">Control total por teclado</h3>
                         <p class="feature-text">Números, operadores, paréntesis, %, ^, coma o punto decimal, Intro para calcular, Retroceso para borrar y Supr/Esc para limpiar.</p>
                     </div>
-                    <div class="feature-item">
+                    <div class="feature-item" data-reveal>
                         <h3 class="feature-title">Tema claro/oscuro y multiplataforma</h3>
                         <p class="feature-text">Alterna entre tema oscuro y claro al instante. Misma app en Windows, Linux, macOS y Android, con ventana redimensionable sin deformar los botones.</p>
                     </div>
