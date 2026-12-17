@@ -8,31 +8,34 @@ Sitio web personal de **ROCANSTUDIO**: escaparate de mis apps creativas y herram
 
 | Página | Contenido |
 |---|---|
-| `index.html` | Inicio: hero con logos animados, avance de apps, teaser de Favorita, Sobre Mí y Contacto. |
-| `apps.html` | Catálogo completo: RustyTranslate y RustyCalculator con descripción, versión/plataformas, enlaces a detalle y a GitHub. |
-| `favorite.html` | Dos tarjetas grandes: cada una abre el repo en GitHub (para dar Star) y enlace a detalle/descarga. |
-| `about.html` | Sobre ROCANSTUDIO: texto corto + CTAs a Mis Apps y Contacto. |
+| `index.html` | Inicio: solo título animado, botón "Ver mis apps" y logos de las 3 apps. |
+| `apps.html` | Catálogo completo: RustyTranslate, RustyCalculator y RustySnip con descripción, versión/plataformas, enlaces a detalle y a GitHub. |
+| `favorite.html` | Tres tarjetas grandes: cada una abre el repo en GitHub (para dar Star) y enlace a detalle/descarga. |
+| `about.html` | Sobre ROCANSTUDIO: descripción real basada en las 3 apps + CTAs a Mis Apps y Contacto. |
 | `contact.html` | Formulario demo etiquetado + canales directos (YouTube, Spotify, Instagram). |
 | `rustytranslate.html` | Detalle de RustyTranslate: features, versión, descargas por plataforma. |
 | `rustycalculator.html` | Detalle de RustyCalculator: features, versión, descargas por plataforma. |
+| `rustysnip.html` | Detalle de RustySnip: features, versión, descargas por plataforma. |
 
 ## Apps
 
 - **RustyTranslate** — <https://github.com/Rocan2007yt/traductor-rust>
 - **RustyCalculator** — <https://github.com/Rocan2007yt/RustyCalculator>
+- **RustySnip** — <https://github.com/Rocan2007yt/RustySnip>
 
 Las descargas de cada app se enlazan desde su página a las releases de su repositorio en GitHub.
 
 ## Estructura
 
 ```
-index.html            Inicio (hero + avances)
-apps.html             Catálogo completo
+index.html            Inicio (título animado + 3 logos)
+apps.html             Catálogo completo (3 apps)
 favorite.html         Elige tu favorita (enlace a GitHub para Star)
-about.html            Sobre Mí
+about.html            Sobre Mí (descripción real)
 contact.html          Contacto (demo) + canales
 rustytranslate.html   Detalle de RustyTranslate
 rustycalculator.html  Detalle de RustyCalculator
+rustysnip.html        Detalle de RustySnip
 styles.css            Estilos de todo el sitio (animaciones incluidas)
 script.js             Menú hamburguesa, formulario demo, scroll reveal
 assets/               Iconos de las apps (512/256 px + srcset)

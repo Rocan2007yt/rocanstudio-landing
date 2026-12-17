@@ -8,6 +8,7 @@
     "contact.html",
     "rustytranslate.html",
     "rustycalculator.html",
+    "rustysnip.html",
     "styles.css",
     "script.js"
   ],
@@ -81,73 +82,43 @@
     {
       "kind": "link",
       "value": "apps.html",
-      "line": 42,
+      "line": 41,
       "file": "index.html"
     },
     {
       "kind": "link",
       "value": "rustytranslate.html",
-      "line": 44,
+      "line": 43,
       "file": "index.html"
     },
     {
       "kind": "link",
       "value": "rustycalculator.html",
-      "line": 48,
+      "line": 47,
       "file": "index.html"
     },
     {
       "kind": "link",
-      "value": "rustytranslate.html",
-      "line": 65,
-      "file": "index.html"
-    },
-    {
-      "kind": "link",
-      "value": "rustycalculator.html",
-      "line": 71,
-      "file": "index.html"
-    },
-    {
-      "kind": "link",
-      "value": "apps.html",
-      "line": 74,
-      "file": "index.html"
-    },
-    {
-      "kind": "link",
-      "value": "favorite.html",
-      "line": 82,
-      "file": "index.html"
-    },
-    {
-      "kind": "link",
-      "value": "about.html",
-      "line": 90,
-      "file": "index.html"
-    },
-    {
-      "kind": "link",
-      "value": "contact.html",
-      "line": 98,
+      "value": "rustysnip.html",
+      "line": 51,
       "file": "index.html"
     },
     {
       "kind": "link",
       "value": "https://www.youtube.com/@DJ_Rocan",
-      "line": 110,
+      "line": 67,
       "file": "index.html"
     },
     {
       "kind": "link",
       "value": "https://open.spotify.com/intl-es/artist/4fAxoLCW8jziVqmbhDoHHQ?si=4e20158ea86f4af9",
-      "line": 111,
+      "line": 68,
       "file": "index.html"
     },
     {
       "kind": "link",
       "value": "https://www.instagram.com/hackboy_07/",
-      "line": 112,
+      "line": 69,
       "file": "index.html"
     },
     {
@@ -172,30 +143,6 @@
       "kind": "id",
       "value": "hero",
       "line": 38,
-      "file": "index.html"
-    },
-    {
-      "kind": "id",
-      "value": "apps",
-      "line": 56,
-      "file": "index.html"
-    },
-    {
-      "kind": "id",
-      "value": "favorite",
-      "line": 78,
-      "file": "index.html"
-    },
-    {
-      "kind": "id",
-      "value": "about",
-      "line": 86,
-      "file": "index.html"
-    },
-    {
-      "kind": "id",
-      "value": "contact",
-      "line": 94,
       "file": "index.html"
     },
     {
@@ -290,20 +237,32 @@
     },
     {
       "kind": "link",
+      "value": "rustysnip.html",
+      "line": 69,
+      "file": "apps.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://github.com/Rocan2007yt/RustySnip",
+      "line": 70,
+      "file": "apps.html"
+    },
+    {
+      "kind": "link",
       "value": "https://www.youtube.com/@DJ_Rocan",
-      "line": 75,
+      "line": 85,
       "file": "apps.html"
     },
     {
       "kind": "link",
       "value": "https://open.spotify.com/intl-es/artist/4fAxoLCW8jziVqmbhDoHHQ?si=4e20158ea86f4af9",
-      "line": 76,
+      "line": 86,
       "file": "apps.html"
     },
     {
       "kind": "link",
       "value": "https://www.instagram.com/hackboy_07/",
-      "line": 77,
+      "line": 87,
       "file": "apps.html"
     },
     {
@@ -422,20 +381,32 @@
     },
     {
       "kind": "link",
+      "value": "https://github.com/Rocan2007yt/RustySnip",
+      "line": 66,
+      "file": "favorite.html"
+    },
+    {
+      "kind": "link",
+      "value": "rustysnip.html",
+      "line": 74,
+      "file": "favorite.html"
+    },
+    {
+      "kind": "link",
       "value": "https://www.youtube.com/@DJ_Rocan",
-      "line": 77,
+      "line": 88,
       "file": "favorite.html"
     },
     {
       "kind": "link",
       "value": "https://open.spotify.com/intl-es/artist/4fAxoLCW8jziVqmbhDoHHQ?si=4e20158ea86f4af9",
-      "line": 78,
+      "line": 89,
       "file": "favorite.html"
     },
     {
       "kind": "link",
       "value": "https://www.instagram.com/hackboy_07/",
-      "line": 79,
+      "line": 90,
       "file": "favorite.html"
     },
     {
@@ -1091,6 +1062,162 @@
       "value": "download-btn",
       "line": 86,
       "file": "rustycalculator.html"
+    },
+    {
+      "kind": "file",
+      "value": "rustysnip.html",
+      "file": "rustysnip.html",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "https://fonts.googleapis.com",
+      "line": 11,
+      "file": "rustysnip.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://fonts.gstatic.com",
+      "line": 12,
+      "file": "rustysnip.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@400;500;600;700&display=swap",
+      "line": 13,
+      "file": "rustysnip.html"
+    },
+    {
+      "kind": "link",
+      "value": "styles.css",
+      "line": 15,
+      "file": "rustysnip.html"
+    },
+    {
+      "kind": "link",
+      "value": "index.html",
+      "line": 21,
+      "file": "rustysnip.html"
+    },
+    {
+      "kind": "link",
+      "value": "index.html",
+      "line": 28,
+      "file": "rustysnip.html"
+    },
+    {
+      "kind": "link",
+      "value": "apps.html",
+      "line": 29,
+      "file": "rustysnip.html"
+    },
+    {
+      "kind": "link",
+      "value": "favorite.html",
+      "line": 30,
+      "file": "rustysnip.html"
+    },
+    {
+      "kind": "link",
+      "value": "about.html",
+      "line": 31,
+      "file": "rustysnip.html"
+    },
+    {
+      "kind": "link",
+      "value": "contact.html",
+      "line": 32,
+      "file": "rustysnip.html"
+    },
+    {
+      "kind": "link",
+      "value": "#download",
+      "line": 44,
+      "file": "rustysnip.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://github.com/Rocan2007yt/RustySnip/releases/tag/v0.1.0",
+      "line": 94,
+      "file": "rustysnip.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://github.com/Rocan2007yt/RustySnip/releases/download/v0.1.0/RustySnip-windows-x64.exe",
+      "line": 98,
+      "file": "rustysnip.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://github.com/Rocan2007yt/RustySnip/releases/download/v0.1.0/RustySnip-linux-x86_64.AppImage",
+      "line": 104,
+      "file": "rustysnip.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://github.com/Rocan2007yt/RustySnip/releases/download/v0.1.0/RustySnip-macos-arm64.dmg",
+      "line": 110,
+      "file": "rustysnip.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://www.youtube.com/@DJ_Rocan",
+      "line": 129,
+      "file": "rustysnip.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://open.spotify.com/intl-es/artist/4fAxoLCW8jziVqmbhDoHHQ?si=4e20158ea86f4af9",
+      "line": 130,
+      "file": "rustysnip.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://www.instagram.com/hackboy_07/",
+      "line": 131,
+      "file": "rustysnip.html"
+    },
+    {
+      "kind": "id",
+      "value": "navbar",
+      "line": 19,
+      "file": "rustysnip.html"
+    },
+    {
+      "kind": "id",
+      "value": "hamburger",
+      "line": 22,
+      "file": "rustysnip.html"
+    },
+    {
+      "kind": "id",
+      "value": "nav-menu",
+      "line": 27,
+      "file": "rustysnip.html"
+    },
+    {
+      "kind": "id",
+      "value": "top",
+      "line": 38,
+      "file": "rustysnip.html"
+    },
+    {
+      "kind": "id",
+      "value": "features",
+      "line": 48,
+      "file": "rustysnip.html"
+    },
+    {
+      "kind": "id",
+      "value": "download",
+      "line": 89,
+      "file": "rustysnip.html"
+    },
+    {
+      "kind": "id",
+      "value": "download-btn",
+      "line": 94,
+      "file": "rustysnip.html"
     },
     {
       "kind": "file",
