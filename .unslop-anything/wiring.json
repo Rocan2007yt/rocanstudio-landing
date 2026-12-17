@@ -1,0 +1,576 @@
+{
+  "version": 1,
+  "targets": [
+    "index.html",
+    "traductor-rust.html",
+    "rustycalculator.html",
+    "styles.css",
+    "script.js"
+  ],
+  "items": [
+    {
+      "kind": "file",
+      "value": "index.html",
+      "file": "index.html",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "https://fonts.googleapis.com",
+      "line": 10,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://fonts.gstatic.com",
+      "line": 11,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap",
+      "line": 12,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "styles.css",
+      "line": 13,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "#hero",
+      "line": 19,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "#hero",
+      "line": 26,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "#about",
+      "line": 27,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "#apps",
+      "line": 28,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "#favorite",
+      "line": 29,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "#contact",
+      "line": 30,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "#apps",
+      "line": 40,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "traductor-rust.html",
+      "line": 66,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "rustycalculator.html",
+      "line": 72,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://www.youtube.com/@DJ_Rocan",
+      "line": 130,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://open.spotify.com/intl-es/artist/4fAxoLCW8jziVqmbhDoHHQ?si=4e20158ea86f4af9",
+      "line": 131,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://www.instagram.com/hackboy_07/",
+      "line": 132,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "navbar",
+      "line": 17,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "hamburger",
+      "line": 20,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "nav-menu",
+      "line": 25,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "hero",
+      "line": 36,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "about",
+      "line": 45,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "apps",
+      "line": 58,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "favorite",
+      "line": 78,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "favorite-form",
+      "line": 82,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "favorite-input",
+      "line": 84,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "favorite-error",
+      "line": 87,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "favorite-result",
+      "line": 89,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "result-title",
+      "line": 90,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "result-desc",
+      "line": 91,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "contact",
+      "line": 96,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "contact-form",
+      "line": 100,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "contact-name",
+      "line": 103,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "name-error",
+      "line": 104,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "contact-email",
+      "line": 108,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "email-error",
+      "line": 109,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "contact-message",
+      "line": 113,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "message-error",
+      "line": 114,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "contact-success",
+      "line": 118,
+      "file": "index.html"
+    },
+    {
+      "kind": "file",
+      "value": "traductor-rust.html",
+      "file": "traductor-rust.html",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "https://fonts.googleapis.com",
+      "line": 10,
+      "file": "traductor-rust.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://fonts.gstatic.com",
+      "line": 11,
+      "file": "traductor-rust.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap",
+      "line": 12,
+      "file": "traductor-rust.html"
+    },
+    {
+      "kind": "link",
+      "value": "styles.css",
+      "line": 13,
+      "file": "traductor-rust.html"
+    },
+    {
+      "kind": "link",
+      "value": "index.html#hero",
+      "line": 19,
+      "file": "traductor-rust.html"
+    },
+    {
+      "kind": "link",
+      "value": "index.html#hero",
+      "line": 26,
+      "file": "traductor-rust.html"
+    },
+    {
+      "kind": "link",
+      "value": "index.html#about",
+      "line": 27,
+      "file": "traductor-rust.html"
+    },
+    {
+      "kind": "link",
+      "value": "index.html#apps",
+      "line": 28,
+      "file": "traductor-rust.html"
+    },
+    {
+      "kind": "link",
+      "value": "index.html#favorite",
+      "line": 29,
+      "file": "traductor-rust.html"
+    },
+    {
+      "kind": "link",
+      "value": "index.html#contact",
+      "line": 30,
+      "file": "traductor-rust.html"
+    },
+    {
+      "kind": "link",
+      "value": "#download",
+      "line": 42,
+      "file": "traductor-rust.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://github.com/Rocan2007yt/traductor-rust/releases/tag/v0.1.0",
+      "line": 90,
+      "file": "traductor-rust.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://github.com/Rocan2007yt/traductor-rust/releases/download/v0.1.0/traductor-rust-v0.1.0-windows-x64.zip",
+      "line": 94,
+      "file": "traductor-rust.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://github.com/Rocan2007yt/traductor-rust/releases/download/v0.1.0/traductor-rust-v0.1.0-linux-x64.tar.gz",
+      "line": 100,
+      "file": "traductor-rust.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://github.com/Rocan2007yt/traductor-rust/releases/download/v0.1.0/traductor-rust-v0.1.0-macos-x64.tar.gz",
+      "line": 106,
+      "file": "traductor-rust.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://www.youtube.com/@DJ_Rocan",
+      "line": 124,
+      "file": "traductor-rust.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://open.spotify.com/intl-es/artist/4fAxoLCW8jziVqmbhDoHHQ?si=4e20158ea86f4af9",
+      "line": 125,
+      "file": "traductor-rust.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://www.instagram.com/hackboy_07/",
+      "line": 126,
+      "file": "traductor-rust.html"
+    },
+    {
+      "kind": "id",
+      "value": "navbar",
+      "line": 17,
+      "file": "traductor-rust.html"
+    },
+    {
+      "kind": "id",
+      "value": "hamburger",
+      "line": 20,
+      "file": "traductor-rust.html"
+    },
+    {
+      "kind": "id",
+      "value": "nav-menu",
+      "line": 25,
+      "file": "traductor-rust.html"
+    },
+    {
+      "kind": "id",
+      "value": "top",
+      "line": 36,
+      "file": "traductor-rust.html"
+    },
+    {
+      "kind": "id",
+      "value": "features",
+      "line": 46,
+      "file": "traductor-rust.html"
+    },
+    {
+      "kind": "id",
+      "value": "download",
+      "line": 85,
+      "file": "traductor-rust.html"
+    },
+    {
+      "kind": "id",
+      "value": "download-btn",
+      "line": 90,
+      "file": "traductor-rust.html"
+    },
+    {
+      "kind": "file",
+      "value": "rustycalculator.html",
+      "file": "rustycalculator.html",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "https://fonts.googleapis.com",
+      "line": 10,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://fonts.gstatic.com",
+      "line": 11,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap",
+      "line": 12,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "link",
+      "value": "styles.css",
+      "line": 13,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "link",
+      "value": "index.html#hero",
+      "line": 19,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "link",
+      "value": "index.html#hero",
+      "line": 26,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "link",
+      "value": "index.html#about",
+      "line": 27,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "link",
+      "value": "index.html#apps",
+      "line": 28,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "link",
+      "value": "index.html#favorite",
+      "line": 29,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "link",
+      "value": "index.html#contact",
+      "line": 30,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "link",
+      "value": "#download",
+      "line": 42,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://github.com/Rocan2007yt/RustyCalculator/releases/tag/v0.2",
+      "line": 90,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://github.com/Rocan2007yt/RustyCalculator/releases/download/v0.2/RustyCalculator-windows-x64.exe",
+      "line": 94,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://github.com/Rocan2007yt/RustyCalculator/releases/download/v0.2/RustyCalculator-linux-x64",
+      "line": 100,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://github.com/Rocan2007yt/RustyCalculator/releases/download/v0.2/RustyCalculator-macos-arm64.dmg",
+      "line": 106,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://github.com/Rocan2007yt/RustyCalculator/releases/download/v0.2/RustyCalculator-android-arm64.apk",
+      "line": 112,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://www.youtube.com/@DJ_Rocan",
+      "line": 131,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://open.spotify.com/intl-es/artist/4fAxoLCW8jziVqmbhDoHHQ?si=4e20158ea86f4af9",
+      "line": 132,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://www.instagram.com/hackboy_07/",
+      "line": 133,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "id",
+      "value": "navbar",
+      "line": 17,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "id",
+      "value": "hamburger",
+      "line": 20,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "id",
+      "value": "nav-menu",
+      "line": 25,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "id",
+      "value": "top",
+      "line": 36,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "id",
+      "value": "features",
+      "line": 46,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "id",
+      "value": "download",
+      "line": 85,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "id",
+      "value": "download-btn",
+      "line": 90,
+      "file": "rustycalculator.html"
+    },
+    {
+      "kind": "file",
+      "value": "styles.css",
+      "file": "styles.css",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "script.js",
+      "file": "script.js",
+      "line": 1
+    }
+  ]
+}

@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RustyTranslate: traductor nativo 100 % offline con OCR integrado. Sin internet, tus textos nunca salen de tu dispositivo.">
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
-    <title>Traductor Rust - Traducción y OCR 100 % offline</title>
+    <title>RustyTranslate - Traducción y OCR 100 % offline</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -17,16 +18,16 @@
     <header class="navbar" id="navbar">
         <div class="navbar-container">
             <a href="index.html#hero" class="navbar-logo">ROCAN<span>STUDIO</span></a>
-            <button class="hamburger" id="hamburger" aria-label="Abrir menú de navegación">
+            <button class="hamburger" id="hamburger" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-menu">
                 <span class="hamburger-line"></span>
                 <span class="hamburger-line"></span>
                 <span class="hamburger-line"></span>
             </button>
-            <nav class="nav-menu" id="nav-menu">
+            <nav class="nav-menu" id="nav-menu" aria-label="Principal">
                 <a href="index.html#hero" class="nav-link">Inicio</a>
-                <a href="index.html#about" class="nav-link">Sobre Mí</a>
                 <a href="index.html#apps" class="nav-link">Mis Apps</a>
                 <a href="index.html#favorite" class="nav-link">Favorita</a>
+                <a href="index.html#about" class="nav-link">Sobre Mí</a>
                 <a href="index.html#contact" class="nav-link">Contacto</a>
             </nav>
         </div>
@@ -35,46 +36,40 @@
     <main>
         <section class="app-hero" id="top">
             <div class="app-hero-content">
-                <div class="app-hero-icon" aria-hidden="true">&#127760;</div>
-                <h1 class="app-hero-title">Traductor <span class="glow-text">Rust</span></h1>
+                <img class="app-hero-logo" src="assets/traductor-icon.png" srcset="assets/traductor-icon-256.png 256w, assets/traductor-icon.png 512w" sizes="140px" width="140" height="140" alt="Logo de RustyTranslate">
+                <h1 class="app-hero-title">RustyTranslate</h1>
                 <p class="app-hero-subtitle">Traductor nativo offline con OCR integrado, construido en Rust con egui, sherpa-onnx y argos-translate. Sin conexión a internet: tus textos nunca salen de tu dispositivo.</p>
-                <p class="app-meta">Rust &middot; Versión v0.1.0 &middot; Windows / Linux / macOS</p>
+                <p class="app-meta">Versión v0.1.0 para Windows, Linux y macOS (64 bits). Hecho en Rust.</p>
                 <a href="#download" class="cta-button">Descargar</a>
             </div>
         </section>
 
         <section class="about" id="features">
             <div class="section-container">
-                <h2 class="section-title">Qué puede hacer <span class="glow-text">Traductor Rust</span></h2>
+                <h2 class="section-title">Qué puede hacer RustyTranslate</h2>
                 <p class="section-subtitle">Traducción y OCR sin internet, sin cuentas y sin enviar datos a ningún servidor.</p>
                 <div class="features-grid">
                     <div class="feature-item">
-                        <div class="feature-icon" aria-hidden="true">&#127760;</div>
                         <h3 class="feature-title">Traducción 100 % offline</h3>
                         <p class="feature-text">Traduce sin conexión con argos-translate / OPUS-MT. Español ↔ inglés, francés, alemán, italiano, portugués y más pares, con detección de idioma automática.</p>
                     </div>
                     <div class="feature-item">
-                        <div class="feature-icon" aria-hidden="true">&#128247;</div>
                         <h3 class="feature-title">OCR integrado</h3>
                         <p class="feature-text">Extrae el texto de imágenes con PP-OCRv4 vía sherpa-onnx: arrastra una imagen, pega una captura o selecciona un archivo y tradúcelo al momento.</p>
                     </div>
                     <div class="feature-item">
-                        <div class="feature-icon" aria-hidden="true">&#128274;</div>
                         <h3 class="feature-title">Privacidad total</h3>
                         <p class="feature-text">Tus datos nunca salen de tu dispositivo. Sin APIs externas, sin claves y sin telemetría: todo se procesa en local.</p>
                     </div>
                     <div class="feature-item">
-                        <div class="feature-icon" aria-hidden="true">&#9000;</div>
                         <h3 class="feature-title">Portapapeles y atajos globales</h3>
                         <p class="feature-text">Traduce el portapapeles con Ctrl+Shift+T, haz OCR con Ctrl+Shift+O, captura pantalla con Ctrl+Shift+S e intercambia idiomas con Ctrl+Shift+L.</p>
                     </div>
                     <div class="feature-item">
-                        <div class="feature-icon" aria-hidden="true">&#128220;</div>
                         <h3 class="feature-title">Historial persistente</h3>
                         <p class="feature-text">Guarda tus traducciones anteriores, búscalas cuando las necesites y expórtalas en JSON o CSV.</p>
                     </div>
                     <div class="feature-item">
-                        <div class="feature-icon" aria-hidden="true">&#127912;</div>
                         <h3 class="feature-title">Rápido, nativo y con temas</h3>
                         <p class="feature-text">Interfaz nativa con egui, binario único y temas claro, oscuro y automático a tu elección.</p>
                     </div>
@@ -84,7 +79,7 @@
 
         <section class="download-section" id="download">
             <div class="section-container">
-                <h2 class="section-title">Descargar <span class="glow-text">Traductor Rust</span></h2>
+                <h2 class="section-title">Descargar RustyTranslate</h2>
                 <p class="section-subtitle">Versión v0.1.0 disponible en GitHub Releases para Windows, Linux y macOS.</p>
                 <div class="download-box">
                     <a href="https://github.com/Rocan2007yt/traductor-rust/releases/tag/v0.1.0" class="cta-button download-button" id="download-btn" target="_blank" rel="noopener">Descargar desde GitHub Releases</a>

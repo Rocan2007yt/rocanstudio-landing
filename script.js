@@ -1,57 +1,38 @@
 document.addEventListener('DOMContentLoaded', function () {
 
-    // ===== HAMBURGER MENU =====
+    // ===== HAMBURGER MENU ===== (solo existe el botón en las 3 páginas)
     const hamburger = document.getElementById('hamburger');
     const navMenu = document.getElementById('nav-menu');
 
     if (hamburger && navMenu) {
         const navLinks = navMenu.querySelectorAll('.nav-link');
 
+        function setMenu(open) {
+            hamburger.classList.toggle('active', open);
+            navMenu.classList.toggle('active', open);
+            hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
+            hamburger.setAttribute('aria-label', open ? 'Cerrar menú de navegación' : 'Abrir menú de navegación');
+        }
+
         hamburger.addEventListener('click', function () {
-            hamburger.classList.toggle('active');
-            navMenu.classList.toggle('active');
+            setMenu(!navMenu.classList.contains('active'));
         });
 
         navLinks.forEach(function (link) {
             link.addEventListener('click', function () {
-                hamburger.classList.remove('active');
-                navMenu.classList.remove('active');
+                setMenu(false);
             });
         });
-    }
 
-    // ===== FAVORITE APP FORM =====
-    // Solo existe en index.html; en las páginas de detalle no debe romper el script.
-    const favoriteForm = document.getElementById('favorite-form');
-    const favoriteInput = document.getElementById('favorite-input');
-    const favoriteError = document.getElementById('favorite-error');
-    const favoriteResult = document.getElementById('favorite-result');
-    const resultTitle = document.getElementById('result-title');
-    const resultDesc = document.getElementById('result-desc');
-
-    if (favoriteForm && favoriteInput && favoriteError && favoriteResult && resultTitle && resultDesc) {
-        favoriteForm.addEventListener('submit', function (event) {
-            event.preventDefault();
-
-            var appName = favoriteInput.value.trim();
-
-            if (appName === '') {
-                favoriteError.textContent = 'Por favor, escribe el nombre de una app.';
-                favoriteResult.classList.remove('visible');
-                return;
+        document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape' && navMenu.classList.contains('active')) {
+                setMenu(false);
+                hamburger.focus();
             }
-
-            favoriteError.textContent = '';
-
-            resultTitle.textContent = 'Estás viendo la landing de ' + appName;
-            resultDesc.textContent = appName + ' es una de las apps más populares de ROCANSTUDIO. Diseñada para creadores que buscan herramientas potentes y directas, esta app combina funcionalidad brutal con una experiencia visual que no olvidarás. Pronto habrá novedades.';
-            favoriteResult.classList.add('visible');
-
-            favoriteInput.value = '';
         });
     }
 
-    // ===== CONTACT FORM =====
+    // ===== CONTACT FORM (demo: no envía datos a ningún servidor) =====
     // Solo existe en index.html; en las páginas de detalle no debe romper el script.
     const contactForm = document.getElementById('contact-form');
     const contactSuccess = document.getElementById('contact-success');
@@ -70,35 +51,45 @@ document.addEventListener('DOMContentLoaded', function () {
             nameError.textContent = '';
             emailError.textContent = '';
             messageError.textContent = '';
+            nameInput.removeAttribute('aria-invalid');
+            emailInput.removeAttribute('aria-invalid');
+            messageInput.removeAttribute('aria-invalid');
+            contactSuccess.textContent = '';
             contactSuccess.classList.remove('visible');
 
-            var valid = true;
+            var firstInvalid = null;
 
             if (nameInput.value.trim() === '') {
                 nameError.textContent = 'El nombre es obligatorio.';
-                valid = false;
+                nameInput.setAttribute('aria-invalid', 'true');
+                firstInvalid = firstInvalid || nameInput;
             }
 
             var emailValue = emailInput.value.trim();
             if (emailValue === '') {
                 emailError.textContent = 'El email es obligatorio.';
-                valid = false;
+                emailInput.setAttribute('aria-invalid', 'true');
+                firstInvalid = firstInvalid || emailInput;
             } else if (emailValue.indexOf('@') === -1 || emailValue.indexOf('.') === -1) {
                 emailError.textContent = 'Introduce un email válido.';
-                valid = false;
+                emailInput.setAttribute('aria-invalid', 'true');
+                firstInvalid = firstInvalid || emailInput;
             }
 
             if (messageInput.value.trim() === '') {
                 messageError.textContent = 'El mensaje es obligatorio.';
-                valid = false;
+                messageInput.setAttribute('aria-invalid', 'true');
+                firstInvalid = firstInvalid || messageInput;
             }
 
-            if (!valid) return;
+            if (firstInvalid) {
+                firstInvalid.focus();
+                return;
+            }
 
-            contactSuccess.textContent = '¡Mensaje enviado! Gracias, ' + nameInput.value.trim() + '. Te responderé pronto.';
+            // Demo honesta: NO se envía nada y NO se borra el formulario.
+            contactSuccess.textContent = 'Esto es una demo: tu mensaje no se ha enviado. Para escribirme de verdad, usa mis canales del pie de página.';
             contactSuccess.classList.add('visible');
-
-            contactForm.reset();
         });
     }
 });
