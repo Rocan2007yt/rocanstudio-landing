@@ -19,7 +19,7 @@ Sitio web personal de **ROCANSTUDIO**: escaparate de mis apps creativas y herram
 
 ## Apps
 
-- **RustyTranslate** — <https://github.com/Rocan2007yt/traductor-rust>
+- **RustyTranslate** — <https://github.com/Rocan2007yt/RustyTranslate>
 - **RustyCalculator** — <https://github.com/Rocan2007yt/RustyCalculator>
 - **RustySnip** — <https://github.com/Rocan2007yt/RustySnip>
 
